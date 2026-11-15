@@ -49,24 +49,21 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-26-1-qt9bjpo5g9g",
-      "grp-26-2-cql88a1dvrc",
-      "grp-26-3-3vqc2n0p93k",
-      "grp-26-4-i33orkpjt0c",
-      "grp-26-5-kghuclh1rb4"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-26-1-o4f3siknjbo",
+      "grp-26-2-sjqa13o856c",
+      "grp-26-3-pq107lmh3us",
+      "grp-26-4-icbvism2jp",
+      "grp-26-5-qp37i5t7bas"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-26-1-qt9bjpo5g9g",
+      "tag": "grp-26-1-o4f3siknjbo",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -88,7 +85,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "faster.lizeg.ru",
+          "serverName": "faster.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -96,7 +93,7 @@
       }
     },
     {
-      "tag": "grp-26-2-cql88a1dvrc",
+      "tag": "grp-26-2-sjqa13o856c",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -118,7 +115,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "de.lizeg.ru",
+          "serverName": "de.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -126,7 +123,41 @@
       }
     },
     {
-      "tag": "grp-26-3-3vqc2n0p93k",
+      "tag": "grp-26-3-pq107lmh3us",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "germany.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "50",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-26-4-icbvism2jp",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -160,67 +191,29 @@
       }
     },
     {
-      "tag": "grp-26-4-i33orkpjt0c",
+      "tag": "grp-26-5-qp37i5t7bas",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
+            "address": "test999.neat-crane.test-cdn-kkk.com",
             "port": 443,
             "users": [
               {
                 "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "50",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-26-5-kghuclh1rb4",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "test.fine-vault.test-cdn-kkk.com",
-            "port": 50443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
                 "encryption": "none",
-                "flow": ""
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "ads.x5.ru",
-          "authority": "",
-          "mode": false
-        },
+        "network": "tcp",
+        "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "ads.x5.ru",
+          "serverName": "faster.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -244,43 +237,41 @@
       {
         "tag": "bal_26",
         "selector": [
-          "grp-26-1-qt9bjpo5g9g",
-          "grp-26-2-cql88a1dvrc",
-          "grp-26-3-3vqc2n0p93k",
-          "grp-26-4-i33orkpjt0c"
+          "grp-26-1-o4f3siknjbo",
+          "grp-26-2-sjqa13o856c",
+          "grp-26-3-pq107lmh3us",
+          "grp-26-4-icbvism2jp"
         ],
-        "fallbackTag": "grp-26-5-kghuclh1rb4",
+        "fallbackTag": "grp-26-5-qp37i5t7bas",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-26-1-qt9bjpo5g9g",
+                "match": "grp-26-1-o4f3siknjbo",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-26-2-cql88a1dvrc",
+                "match": "grp-26-2-sjqa13o856c",
                 "regexp": false,
-                "value": 5000000
+                "value": 100000000
               },
               {
-                "match": "grp-26-3-3vqc2n0p93k",
+                "match": "grp-26-3-pq107lmh3us",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-26-4-i33orkpjt0c",
+                "match": "grp-26-4-icbvism2jp",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-26-5-kghuclh1rb4",
+                "match": "grp-26-5-qp37i5t7bas",
                 "regexp": false,
-                "value": 20000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -376,7 +367,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436211310_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743155869_error_log.txt"
   }
     },
     {
@@ -429,23 +420,21 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-28-1-ptni7tomkh8",
-      "grp-28-2-f8jqc8mmlgk",
-      "grp-28-3-je3j8ncvqpg",
-      "grp-28-4-97b5mk7deeo"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-28-1-ieg33bf34qk",
+      "grp-28-2-rrp8idh9oqo",
+      "grp-28-3-fivvsouqo34",
+      "grp-28-4-ck3g33kk9v",
+      "grp-28-5-b6mpt01ard8"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-28-1-ptni7tomkh8",
+      "tag": "grp-28-1-ieg33bf34qk",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -467,7 +456,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "de.lizeg.ru",
+          "serverName": "de.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -475,7 +464,41 @@
       }
     },
     {
-      "tag": "grp-28-2-f8jqc8mmlgk",
+      "tag": "grp-28-2-rrp8idh9oqo",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "germany.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "50",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-28-3-fivvsouqo34",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -509,41 +532,43 @@
       }
     },
     {
-      "tag": "grp-28-3-je3j8ncvqpg",
+      "tag": "grp-28-4-ck3g33kk9v",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
+            "address": "metrics.pc-club.app",
             "port": 443,
             "users": [
               {
                 "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
+                "encryption": "mlkem768x25519plus.native.0rtt.v-7SQRHD1uQ1dFudMkXoGqHrisnsnYjzICLWmc3l1iY.lvV9jnuFV8xkhxwDmGQOWHEHyepeTsN4YkHDWQTIN6I6uxkufqgnC-rEZICW6SgltNO2FjanZLepI4iosvaDl0teXhGnZEEJpWN0PWspNvtWCuRsQfA4MvnE_XcMabIcunASPtV2jhVXFsvNZTkM31hSLwFvSdGet3YShvJS7pmkddiAXmiyghiSCwvBpsB0uRIpFPgrx0mTtYe7gbG08hKoGveHq4lfDRUX-ImV3nqLmmKCU3GU7ZOSbhQs_ZwZ7UkEREXN2dESt8Qz4YFw3WifW3utOiF70xqO5TZ0EShHqNFms7elmzlhtEEkbfbAAvWbt3ab93pQSAgGYNsIiHgJc2F1CmgzWpA2p7uFSpqBpZE_HhxE4qA2gEFDT2lV8OyF4QtJ88PCkFqIGXEXn1SfHEGOESG6YIa31xI6pflx56EnizqlqEfDTHWTiCUQA1qjsShvhcq_FaJTthRXOmElOAcQc-e4NfK5vlkcroPIqIYnkccaXlsWw1Sa48pOc0U1N6GmMtB3WeoJtygap_elcISRPZq15Thj1eGP_0BRjfQe9RaYz6Qj8Sl2L2JrrvRElpYPq4qGNUvAHjBJBzWmzrU70tfPTLdyddE3OrAjOOJBYkhzVewlzsxBTWikZPsrrXhpk0QeuctIBHjJiHgLRxurlaN3t8ZRMhyi1PlQgPQX1ZtMqmaCDaRn8QFn1WlJgCoLIFZv_MMOvbJFcWx5OeSXsLxokEmoZtsYOWjDdggcqTtNgXpM1wuj7-eIq4xzjlccIeig43fK-7JLcQESVasA_EA-Kyx-jIkyl6FEoxhM5EJMEwt9-7wB6Hi6vTJRDVmJLQDHlxqTS3haAOcLZxI7ooCjuUmKh3Oyedx1HVHA0lBKl_YwdFMYApwWmHklSTQnHAItPUtTw7vNIEFBygStijW4Z6CpnuFGdlGkzdkiaLw-1Ea4MRO3tISScXAXGlmOLIhOlrSk04I5H1OApehNv1IS1PYkMzYSUJUCMGRk5XC7RVh32MhdSjKALDU2tcJjSHk2cGpKhPuBELFhvLpoYEl9A4C4OMnJkCKi22qMuikbA0kUrLBH50M1_6G_7rJFAgtLP-mU6JnOw4kVWUDE_Mly62Mr07ys1BUIl8edGzI8PYSzIpx_tvF6twF6QTUX65d2hSsezLQ3uIFtgfYgIKWZUuN7UqHG4_YPVZxLhAAlUwuEqYeh49ZjTbsMZDxSCiigMsWidpmIqjJkTdHD0iS2WpoDv0qUPZpIwoUNznU9iDRxPfQgSkuSONOiEiMq16K9yPy2z_CM-JFtnHJ6TpFKbjGZJ9dBPIFEapCOxeBgaANmA2nMfXdu1vRAy8ZbayYHSNhL1rBEC2N-5JZkfKQ7X9FEpKGk2-E2vwuNbxYc4jYeQtlUKNK7F7MTiFx2UXLMiqAU3fYsAXYxSgMG1RpzLthre-YngMTK5ioK4HEBHFYu39cp9KRnqbcGZfWvUdYzUmypQbYR4iQtH4U0YhXHnfV_cPkNowo70xOTluMFXTBQP9cRz0I0JVpD1z-0eXl-JU7ncW_9g3FSl9Fi5nxzklkhj4SGKwc",
+                "flow": ""
               }
-            ],
-            "address": "31.177.111.37"
+            ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
+        "network": "ws",
+        "wsSettings": {
+          "path": "/videos/k.mp4",
+          "headers": {
+            "Host": "metrics.pc-club.app"
+          }
         },
-        "realitySettings": {
-          "shortId": "50",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "metrics.pc-club.app",
+          "fingerprint": "edge",
+          "alpn": [
+            "http/1.1"
+          ]
         }
       }
     },
     {
-      "tag": "grp-28-4-97b5mk7deeo",
+      "tag": "grp-28-5-b6mpt01ard8",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -593,37 +618,41 @@
       {
         "tag": "bal_28",
         "selector": [
-          "grp-28-1-ptni7tomkh8",
-          "grp-28-2-f8jqc8mmlgk",
-          "grp-28-3-je3j8ncvqpg"
+          "grp-28-1-ieg33bf34qk",
+          "grp-28-2-rrp8idh9oqo",
+          "grp-28-3-fivvsouqo34",
+          "grp-28-4-ck3g33kk9v"
         ],
-        "fallbackTag": "grp-28-4-97b5mk7deeo",
+        "fallbackTag": "grp-28-5-b6mpt01ard8",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-28-1-ptni7tomkh8",
+                "match": "grp-28-1-ieg33bf34qk",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-28-2-f8jqc8mmlgk",
+                "match": "grp-28-2-rrp8idh9oqo",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-28-3-je3j8ncvqpg",
+                "match": "grp-28-3-fivvsouqo34",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-28-4-97b5mk7deeo",
+                "match": "grp-28-4-ck3g33kk9v",
                 "regexp": false,
-                "value": 300000000
+                "value": 2147483647
+              },
+              {
+                "match": "grp-28-5-b6mpt01ard8",
+                "regexp": false,
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -719,7 +748,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436227276_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743229740_error_log.txt"
   }
     },
     {
@@ -772,23 +801,20 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-43-1-7k9ij70i9i",
-      "grp-43-2-ir8hmh9r31o",
-      "grp-43-3-33kiipimjjo",
-      "grp-43-4-h619o3rlq9k"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-43-1-t3r5516ju1c",
+      "grp-43-2-lda1g81fhb4",
+      "grp-43-3-507g5lqqqc8",
+      "grp-43-4-de9g7kcgm4"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-43-1-7k9ij70i9i",
+      "tag": "grp-43-1-t3r5516ju1c",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -810,7 +836,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "de.lizeg.ru",
+          "serverName": "de.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -818,7 +844,41 @@
       }
     },
     {
-      "tag": "grp-43-2-ir8hmh9r31o",
+      "tag": "grp-43-2-lda1g81fhb4",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "germany.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "50",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-43-3-507g5lqqqc8",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -852,67 +912,29 @@
       }
     },
     {
-      "tag": "grp-43-3-33kiipimjjo",
+      "tag": "grp-43-4-de9g7kcgm4",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
+            "address": "test.fine-pond.test-cdn-kkk.com",
             "port": 443,
             "users": [
               {
                 "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "8126804b",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-43-4-h619o3rlq9k",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "test.fine-vault.test-cdn-kkk.com",
-            "port": 50443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
                 "encryption": "none",
-                "flow": ""
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "ads.x5.ru",
-          "authority": "",
-          "mode": false
-        },
+        "network": "tcp",
+        "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "ads.x5.ru",
+          "serverName": "de.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -936,37 +958,35 @@
       {
         "tag": "bal_43",
         "selector": [
-          "grp-43-1-7k9ij70i9i",
-          "grp-43-2-ir8hmh9r31o",
-          "grp-43-3-33kiipimjjo"
+          "grp-43-1-t3r5516ju1c",
+          "grp-43-2-lda1g81fhb4",
+          "grp-43-3-507g5lqqqc8"
         ],
-        "fallbackTag": "grp-43-4-h619o3rlq9k",
+        "fallbackTag": "grp-43-4-de9g7kcgm4",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-43-1-7k9ij70i9i",
+                "match": "grp-43-1-t3r5516ju1c",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-43-2-ir8hmh9r31o",
+                "match": "grp-43-2-lda1g81fhb4",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-43-3-33kiipimjjo",
+                "match": "grp-43-3-507g5lqqqc8",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-43-4-h619o3rlq9k",
+                "match": "grp-43-4-de9g7kcgm4",
                 "regexp": false,
-                "value": 20000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -1062,7 +1082,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436241303_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743242001_error_log.txt"
   }
     },
     {
@@ -1115,23 +1135,20 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-44-1-ru8bd7fmir",
-      "grp-44-2-9ugdscr5nss",
-      "grp-44-3-ubv8dhct9j",
-      "grp-44-4-mj9vc4ors3k"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-44-1-qj2sabljpfs",
+      "grp-44-2-p0jc9rn0ncc",
+      "grp-44-3-q7d0v6ji00o",
+      "grp-44-4-4jm78uh1cu4"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-44-1-ru8bd7fmir",
+      "tag": "grp-44-1-qj2sabljpfs",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1153,7 +1170,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "quick.lizeg.ru",
+          "serverName": "quick.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -1161,7 +1178,41 @@
       }
     },
     {
-      "tag": "grp-44-2-9ugdscr5nss",
+      "tag": "grp-44-2-p0jc9rn0ncc",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "sweden.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "ba1cb91f",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-44-3-q7d0v6ji00o",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1195,67 +1246,29 @@
       }
     },
     {
-      "tag": "grp-44-3-ubv8dhct9j",
+      "tag": "grp-44-4-4jm78uh1cu4",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
+            "address": "test.dawn-eagle.test-cdn-kkk.com",
             "port": 443,
             "users": [
               {
                 "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "5ebf2a4d",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-44-4-mj9vc4ors3k",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "test.fine-vault.test-cdn-kkk.com",
-            "port": 50443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
                 "encryption": "none",
-                "flow": ""
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "grpc",
-        "grpcSettings": {
-          "serviceName": "ads.x5.ru",
-          "authority": "",
-          "mode": false
-        },
+        "network": "tcp",
+        "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "ads.x5.ru",
+          "serverName": "quick.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -1279,37 +1292,35 @@
       {
         "tag": "bal_44",
         "selector": [
-          "grp-44-1-ru8bd7fmir",
-          "grp-44-2-9ugdscr5nss",
-          "grp-44-3-ubv8dhct9j"
+          "grp-44-1-qj2sabljpfs",
+          "grp-44-2-p0jc9rn0ncc",
+          "grp-44-3-q7d0v6ji00o"
         ],
-        "fallbackTag": "grp-44-4-mj9vc4ors3k",
+        "fallbackTag": "grp-44-4-4jm78uh1cu4",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-44-1-ru8bd7fmir",
+                "match": "grp-44-1-qj2sabljpfs",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-44-2-9ugdscr5nss",
+                "match": "grp-44-2-p0jc9rn0ncc",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-44-3-ubv8dhct9j",
+                "match": "grp-44-3-q7d0v6ji00o",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-44-4-mj9vc4ors3k",
+                "match": "grp-44-4-4jm78uh1cu4",
                 "regexp": false,
-                "value": 20000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -1405,7 +1416,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436251746_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743252347_error_log.txt"
   }
     },
     {
@@ -1458,23 +1469,20 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-45-1-f6og0vpoksg",
-      "grp-45-2-77027qa5cp8",
-      "grp-45-3-sc8cuhm3j74",
-      "grp-45-4-qtuhg6qr6f4"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-45-1-l0ue1egloe8",
+      "grp-45-2-h9nbo3bsrkc",
+      "grp-45-3-0n5vkjpjdvg",
+      "grp-45-4-d9ec7ivjgio"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-45-1-f6og0vpoksg",
+      "tag": "grp-45-1-l0ue1egloe8",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1496,7 +1504,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "quick-fi.lizeg.ru",
+          "serverName": "quick-fi.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -1504,7 +1512,41 @@
       }
     },
     {
-      "tag": "grp-45-2-77027qa5cp8",
+      "tag": "grp-45-2-h9nbo3bsrkc",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "finland.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "ea4b8328",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-45-3-0n5vkjpjdvg",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1538,41 +1580,7 @@
       }
     },
     {
-      "tag": "grp-45-3-sc8cuhm3j74",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "cac0547f",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-45-4-qtuhg6qr6f4",
+      "tag": "grp-45-4-d9ec7ivjgio",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1594,7 +1602,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "quick-fi.lizeg.ru",
+          "serverName": "quick-fi.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -1618,37 +1626,35 @@
       {
         "tag": "bal_45",
         "selector": [
-          "grp-45-1-f6og0vpoksg",
-          "grp-45-2-77027qa5cp8",
-          "grp-45-3-sc8cuhm3j74"
+          "grp-45-1-l0ue1egloe8",
+          "grp-45-2-h9nbo3bsrkc",
+          "grp-45-3-0n5vkjpjdvg"
         ],
-        "fallbackTag": "grp-45-4-qtuhg6qr6f4",
+        "fallbackTag": "grp-45-4-d9ec7ivjgio",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-45-1-f6og0vpoksg",
+                "match": "grp-45-1-l0ue1egloe8",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-45-2-77027qa5cp8",
+                "match": "grp-45-2-h9nbo3bsrkc",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-45-3-sc8cuhm3j74",
+                "match": "grp-45-3-0n5vkjpjdvg",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-45-4-qtuhg6qr6f4",
+                "match": "grp-45-4-d9ec7ivjgio",
                 "regexp": false,
-                "value": 20000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -1744,7 +1750,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436259857_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743261771_error_log.txt"
   }
     },
     {
@@ -1797,23 +1803,20 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-46-1-9uluptsc8d8",
-      "grp-46-2-mse9gnsk868",
-      "grp-46-3-d1jeq8d3pfs",
-      "grp-46-4-rueb80edbmo"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-46-1-2s5fds9ru54",
+      "grp-46-2-4rocldqdg9",
+      "grp-46-3-bcqihlcu334",
+      "grp-46-4-ovql2t313f"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-46-1-9uluptsc8d8",
+      "tag": "grp-46-1-2s5fds9ru54",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1835,7 +1838,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "cdn-ru.lizeg.ru",
+          "serverName": "cdn-ru.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -1843,7 +1846,41 @@
       }
     },
     {
-      "tag": "grp-46-2-mse9gnsk868",
+      "tag": "grp-46-2-4rocldqdg9",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "estonia.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "9a4294c6",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-46-3-bcqihlcu334",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1877,41 +1914,7 @@
       }
     },
     {
-      "tag": "grp-46-3-d1jeq8d3pfs",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "32be2c0a",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-46-4-rueb80edbmo",
+      "tag": "grp-46-4-ovql2t313f",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -1933,7 +1936,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "cdn-ru.lizeg.ru",
+          "serverName": "cdn-ru.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -1957,37 +1960,35 @@
       {
         "tag": "bal_46",
         "selector": [
-          "grp-46-1-9uluptsc8d8",
-          "grp-46-2-mse9gnsk868",
-          "grp-46-3-d1jeq8d3pfs"
+          "grp-46-1-2s5fds9ru54",
+          "grp-46-2-4rocldqdg9",
+          "grp-46-3-bcqihlcu334"
         ],
-        "fallbackTag": "grp-46-4-rueb80edbmo",
+        "fallbackTag": "grp-46-4-ovql2t313f",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-46-1-9uluptsc8d8",
+                "match": "grp-46-1-2s5fds9ru54",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-46-2-mse9gnsk868",
+                "match": "grp-46-2-4rocldqdg9",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-46-3-d1jeq8d3pfs",
+                "match": "grp-46-3-bcqihlcu334",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-46-4-rueb80edbmo",
+                "match": "grp-46-4-ovql2t313f",
                 "regexp": false,
-                "value": 20000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -2083,7 +2084,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436268247_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743271215_error_log.txt"
   }
     },
     {
@@ -2136,23 +2137,20 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-52-1-mam736fahok",
-      "grp-52-2-cefrpu5vk9o",
-      "grp-52-3-ul5boi7i6d8",
-      "grp-52-4-3th2q4repnk"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-52-1-u3lu9u3s17g",
+      "grp-52-2-0vko81o0gsk",
+      "grp-52-3-liacjq9qkjc",
+      "grp-52-4-1oprbmcmn8k"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-52-1-mam736fahok",
+      "tag": "grp-52-1-u3lu9u3s17g",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2174,7 +2172,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "cdn-pl.lizeg.ru",
+          "serverName": "cdn-pl.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -2182,7 +2180,41 @@
       }
     },
     {
-      "tag": "grp-52-2-cefrpu5vk9o",
+      "tag": "grp-52-2-0vko81o0gsk",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "poland.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "0b8608d0",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-52-3-liacjq9qkjc",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2216,41 +2248,7 @@
       }
     },
     {
-      "tag": "grp-52-3-ul5boi7i6d8",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "15aacc12",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-52-4-3th2q4repnk",
+      "tag": "grp-52-4-1oprbmcmn8k",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2300,37 +2298,35 @@
       {
         "tag": "bal_52",
         "selector": [
-          "grp-52-1-mam736fahok",
-          "grp-52-2-cefrpu5vk9o",
-          "grp-52-3-ul5boi7i6d8"
+          "grp-52-1-u3lu9u3s17g",
+          "grp-52-2-0vko81o0gsk",
+          "grp-52-3-liacjq9qkjc"
         ],
-        "fallbackTag": "grp-52-4-3th2q4repnk",
+        "fallbackTag": "grp-52-4-1oprbmcmn8k",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-52-1-mam736fahok",
+                "match": "grp-52-1-u3lu9u3s17g",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-52-2-cefrpu5vk9o",
+                "match": "grp-52-2-0vko81o0gsk",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-52-3-ul5boi7i6d8",
+                "match": "grp-52-3-liacjq9qkjc",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-52-4-3th2q4repnk",
+                "match": "grp-52-4-1oprbmcmn8k",
                 "regexp": false,
-                "value": 20000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -2426,7 +2422,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436276574_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743280624_error_log.txt"
   }
     },
     {
@@ -2479,296 +2475,20 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-47-1-80o2brsk9o4",
-      "grp-47-2-7jo1ihlphrc",
-      "grp-47-3-fhsd00bhkm4",
-      "grp-47-4-hpmu37ea24"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-56-1-smogp3hc8fc",
+      "grp-56-2-vprjkavbtk4",
+      "grp-56-3-j105a1ocrjs",
+      "grp-56-4-d338k7f3lgc"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-47-1-80o2brsk9o4",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "test.bear-coral.test-cdn-kkk.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "tcpSettings": {},
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "keycdn.com",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "shortId": "50",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-47-2-7jo1ihlphrc",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "91.240.87.221"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "52732cc8",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-47-3-fhsd00bhkm4",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "52732cc8",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-47-4-hpmu37ea24",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "test.bear-coral.test-cdn-kkk.com",
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "tcpSettings": {},
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "keycdn.com",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "shortId": "50",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "direct",
-      "protocol": "freedom"
-    },
-    {
-      "tag": "block",
-      "protocol": "blackhole"
-    }
-  ],
-  "remarks": "Россия 🇷🇺",
-  "routing": {
-    "domainMatcher": "hybrid",
-    "domainStrategy": "AsIs",
-    "balancers": [
-      {
-        "tag": "bal_47",
-        "selector": [
-          "grp-47-1-80o2brsk9o4",
-          "grp-47-2-7jo1ihlphrc",
-          "grp-47-3-fhsd00bhkm4"
-        ],
-        "fallbackTag": "grp-47-4-hpmu37ea24",
-        "strategy": {
-          "type": "leastLoad",
-          "settings": {
-            "baselines": [
-              "4s"
-            ],
-            "costs": [
-              {
-                "match": "grp-47-1-80o2brsk9o4",
-                "regexp": false,
-                "value": 1
-              },
-              {
-                "match": "grp-47-2-7jo1ihlphrc",
-                "regexp": false,
-                "value": 10000000
-              },
-              {
-                "match": "grp-47-3-fhsd00bhkm4",
-                "regexp": false,
-                "value": 15000000
-              },
-              {
-                "match": "grp-47-4-hpmu37ea24",
-                "regexp": false,
-                "value": 20000000
-              }
-            ],
-            "expected": 1,
-            "maxRTT": "6s"
-          }
-        }
-      }
-    ],
-    "rules": [
-      {
-        "type": "field",
-        "protocol": [
-          "bittorrent"
-        ],
-        "outboundTag": "block"
-      },
-      {
-        "type": "field",
-        "inboundTag": [
-          "socks",
-          "http"
-        ],
-        "network": "tcp,udp",
-        "balancerTag": "bal_47"
-      }
-    ]
-  },
-  "log": {
-    "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436286609_error_log.txt"
-  }
-    },
-    {
-  "dns": {
-    "queryStrategy": "UseIP",
-    "servers": [
-      "1.1.1.1",
-      "1.0.0.1",
-      "8.8.8.8",
-      "8.8.4.4"
-    ]
-  },
-  "inbounds": [
-    {
-      "tag": "socks",
-      "port": 10808,
-      "listen": "127.0.0.1",
-      "protocol": "socks",
-      "settings": {
-        "udp": true,
-        "auth": "noauth"
-      },
-      "sniffing": {
-        "enabled": true,
-        "routeOnly": false,
-        "destOverride": [
-          "http",
-          "tls",
-          "quic"
-        ]
-      }
-    },
-    {
-      "tag": "http",
-      "port": 10809,
-      "listen": "127.0.0.1",
-      "protocol": "http",
-      "settings": {
-        "allowTransparent": false,
-        "auth": "noauth"
-      },
-      "sniffing": {
-        "enabled": true,
-        "routeOnly": false,
-        "destOverride": [
-          "http",
-          "tls",
-          "quic"
-        ]
-      }
-    }
-  ],
-  "burstObservatory": {
-    "subjectSelector": [
-      "grp-56-1-mvm0pes9q7g",
-      "grp-56-2-ol7olms3voo",
-      "grp-56-3-nae5j43vpkg",
-      "grp-56-4-u609q756scg"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
-  },
-  "outbounds": [
-    {
-      "tag": "grp-56-1-mvm0pes9q7g",
+      "tag": "grp-56-1-smogp3hc8fc",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2790,7 +2510,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "li.cdn-tech-images.com",
+          "serverName": "test2.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -2798,7 +2518,41 @@
       }
     },
     {
-      "tag": "grp-56-2-ol7olms3voo",
+      "tag": "grp-56-2-vprjkavbtk4",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "lit.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "c6c01feb",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-56-3-j105a1ocrjs",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2832,41 +2586,7 @@
       }
     },
     {
-      "tag": "grp-56-3-nae5j43vpkg",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "046564ee",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-56-4-u609q756scg",
+      "tag": "grp-56-4-d338k7f3lgc",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -2888,7 +2608,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "li.cdn-tech-images.com",
+          "serverName": "test2.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -2912,37 +2632,35 @@
       {
         "tag": "bal_56",
         "selector": [
-          "grp-56-1-mvm0pes9q7g",
-          "grp-56-2-ol7olms3voo",
-          "grp-56-3-nae5j43vpkg"
+          "grp-56-1-smogp3hc8fc",
+          "grp-56-2-vprjkavbtk4",
+          "grp-56-3-j105a1ocrjs"
         ],
-        "fallbackTag": "grp-56-4-u609q756scg",
+        "fallbackTag": "grp-56-4-d338k7f3lgc",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-56-1-mvm0pes9q7g",
+                "match": "grp-56-1-smogp3hc8fc",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-56-2-ol7olms3voo",
+                "match": "grp-56-2-vprjkavbtk4",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-56-3-nae5j43vpkg",
+                "match": "grp-56-3-j105a1ocrjs",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-56-4-u609q756scg",
+                "match": "grp-56-4-d338k7f3lgc",
                 "regexp": false,
-                "value": 20000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -3038,7 +2756,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436298390_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743293388_error_log.txt"
   }
     },
     {
@@ -3091,23 +2809,20 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-57-1-bjsqkbuaiog",
-      "grp-57-2-jsl8gp57qfs",
-      "grp-57-3-a5up29atkl",
-      "grp-57-4-hp2mh0145ns"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-57-1-n149t4cseeg",
+      "grp-57-2-1odfjf991ao",
+      "grp-57-3-lodhsc4i8hk",
+      "grp-57-4-vf95ldt7r8g"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-57-1-bjsqkbuaiog",
+      "tag": "grp-57-1-n149t4cseeg",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -3129,7 +2844,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "la.cdn-tech-images.com",
+          "serverName": "la.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -3137,7 +2852,41 @@
       }
     },
     {
-      "tag": "grp-57-2-jsl8gp57qfs",
+      "tag": "grp-57-2-1odfjf991ao",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "lat.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "7bf3895e",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-57-3-lodhsc4i8hk",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -3171,41 +2920,7 @@
       }
     },
     {
-      "tag": "grp-57-3-a5up29atkl",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "eaf0e642",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-57-4-hp2mh0145ns",
+      "tag": "grp-57-4-vf95ldt7r8g",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -3227,7 +2942,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "la.cdn-tech-images.com",
+          "serverName": "la.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -3251,37 +2966,35 @@
       {
         "tag": "bal_57",
         "selector": [
-          "grp-57-1-bjsqkbuaiog",
-          "grp-57-2-jsl8gp57qfs",
-          "grp-57-3-a5up29atkl"
+          "grp-57-1-n149t4cseeg",
+          "grp-57-2-1odfjf991ao",
+          "grp-57-3-lodhsc4i8hk"
         ],
-        "fallbackTag": "grp-57-4-hp2mh0145ns",
+        "fallbackTag": "grp-57-4-vf95ldt7r8g",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-57-1-bjsqkbuaiog",
+                "match": "grp-57-1-n149t4cseeg",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-57-2-jsl8gp57qfs",
+                "match": "grp-57-2-1odfjf991ao",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-57-3-a5up29atkl",
+                "match": "grp-57-3-lodhsc4i8hk",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-57-4-hp2mh0145ns",
+                "match": "grp-57-4-vf95ldt7r8g",
                 "regexp": false,
-                "value": 20000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -3377,7 +3090,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436310534_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743301615_error_log.txt"
   }
     },
     {
@@ -3540,7 +3253,7 @@
   "remarks": "🇫🇮 🎮 Игровой 1 Hysteria",
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436324959_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743310540_error_log.txt"
   }
     },
     {
@@ -3709,176 +3422,7 @@
   "remarks": "🇪🇪 🎮 Игровой 2 Hysteria",
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436332811_error_log.txt"
-  }
-    },
-    {
-  "dns": {
-    "servers": [
-      "1.1.1.1",
-      "1.0.0.1"
-    ],
-    "queryStrategy": "UseIP"
-  },
-  "routing": {
-    "rules": [
-      {
-        "type": "field",
-        "protocol": [
-          "bittorrent"
-        ],
-        "outboundTag": "block"
-      },
-      {
-        "type": "field",
-        "domain": [
-          "domain:oneme.ru",
-          "domain:max.ru",
-          "domain:sferum-dev.ru",
-          "domain:okcdn.ru",
-          "domain:vk-apps.ru",
-          "domain:vk.ru",
-          "domain:vk.com",
-          "domain:vk.cc",
-          "domain:vk.link",
-          "domain:vkontakte.ru",
-          "domain:vkontakte.com",
-          "domain:vk-cdn.net",
-          "domain:userapi.com",
-          "domain:vkuser.net",
-          "domain:vkuseraudio.com",
-          "domain:vkuseraudio.net",
-          "domain:vkuservideo.com",
-          "domain:vkuservideo.net",
-          "domain:vkuserlive.com",
-          "domain:vkuserlive.net",
-          "domain:vkpay.io",
-          "domain:vkpay.com",
-          "domain:vkpay.app",
-          "domain:vkcs.cloud",
-          "domain:ok.ru",
-          "domain:odkl.ru",
-          "domain:tamtam.chat",
-          "domain:mycdn.me",
-          "domain:ok.me",
-          "domain:apiok.ru",
-          "domain:apptracer.ru",
-          "domain:vkvideo.ru",
-          "domain:vk.company",
-          "domain:mail.ru",
-          "domain:tech-mail.ru",
-          "domain:vmailru.net",
-          "domain:smailru.net",
-          "domain:appsmail.ru",
-          "domain:cxhub.ru",
-          "domain:dzen.ru",
-          "domain:dzeninfra.ru",
-          "domain:vkplay.ru",
-          "domain:my.games",
-          "domain:algoritmika.org",
-          "domain:yaklass.ru",
-          "domain:umschool.net",
-          "domain:code-class.ru",
-          "domain:summerstage.ru",
-          "domain:vk-stadium.ru",
-          "domain:tetrika-school.ru",
-          "domain:yandex.ru",
-          "domain:yandex.net",
-          "domain:yandex.com",
-          "domain:ya.ru",
-          "domain:dzen.ru",
-          "full:go.yandex"
-        ],
-        "outboundTag": "direct"
-      }
-    ],
-    "domainMatcher": "hybrid",
-    "domainStrategy": "IPIfNonMatch"
-  },
-  "inbounds": [
-    {
-      "tag": "socks",
-      "port": 10808,
-      "listen": "127.0.0.1",
-      "protocol": "socks",
-      "settings": {
-        "udp": true,
-        "auth": "noauth"
-      },
-      "sniffing": {
-        "enabled": true,
-        "routeOnly": false,
-        "destOverride": [
-          "http",
-          "tls",
-          "quic"
-        ]
-      }
-    },
-    {
-      "tag": "http",
-      "port": 10809,
-      "listen": "127.0.0.1",
-      "protocol": "http",
-      "settings": {
-        "allowTransparent": false,
-        "auth": "noauth"
-      },
-      "sniffing": {
-        "enabled": true,
-        "routeOnly": false,
-        "destOverride": [
-          "http",
-          "tls",
-          "quic"
-        ]
-      }
-    }
-  ],
-  "outbounds": [
-    {
-      "tag": "proxy",
-      "protocol": "hysteria",
-      "settings": {
-        "address": "test56.dawn-eagle.test-cdn-kkk.com",
-        "port": 30443,
-        "version": 2
-      },
-      "streamSettings": {
-        "network": "hysteria",
-        "hysteriaSettings": {
-          "version": 2,
-          "auth": "80675306-81ad-455d-b78f-e4d54571f7fa"
-        },
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "hys.ffastdomain-eu.com",
-          "fingerprint": "edge",
-          "alpn": [
-            "h3"
-          ]
-        },
-        "finalmask": {
-          "quicParams": {
-            "debug": false,
-            "congestion": "bbr"
-          }
-        }
-      }
-    },
-    {
-      "tag": "direct",
-      "protocol": "freedom"
-    },
-    {
-      "tag": "block",
-      "protocol": "blackhole"
-    }
-  ],
-  "remarks": "🇸🇪 🎮 Игровой 3 Hysteria",
-  "log": {
-    "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436341020_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743320033_error_log.txt"
   }
     },
     {
@@ -3931,23 +3475,20 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-49-1-117qd71cvdo",
-      "grp-49-2-tpvtv25u5r4",
-      "grp-49-3-hcsddmghn7c",
-      "grp-49-4-bf11sv8a9dc"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-49-1-4dthvigouts",
+      "grp-49-2-2tvghtb91oo",
+      "grp-49-3-c57htakm4sg",
+      "grp-49-4-g0r8rr0d85g"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-49-1-117qd71cvdo",
+      "tag": "grp-49-1-4dthvigouts",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -3969,7 +3510,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "nl.lizeg.ru",
+          "serverName": "nl.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -3977,7 +3518,41 @@
       }
     },
     {
-      "tag": "grp-49-2-tpvtv25u5r4",
+      "tag": "grp-49-2-2tvghtb91oo",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "nir.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "6586d554",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-49-3-c57htakm4sg",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -4011,41 +3586,7 @@
       }
     },
     {
-      "tag": "grp-49-3-hcsddmghn7c",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "826f6003",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-49-4-bf11sv8a9dc",
+      "tag": "grp-49-4-g0r8rr0d85g",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -4067,7 +3608,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "nl.lizeg.ru",
+          "serverName": "nl.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -4091,37 +3632,35 @@
       {
         "tag": "bal_49",
         "selector": [
-          "grp-49-1-117qd71cvdo",
-          "grp-49-2-tpvtv25u5r4",
-          "grp-49-3-hcsddmghn7c"
+          "grp-49-1-4dthvigouts",
+          "grp-49-2-2tvghtb91oo",
+          "grp-49-3-c57htakm4sg"
         ],
-        "fallbackTag": "grp-49-4-bf11sv8a9dc",
+        "fallbackTag": "grp-49-4-g0r8rr0d85g",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-49-1-117qd71cvdo",
+                "match": "grp-49-1-4dthvigouts",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-49-2-tpvtv25u5r4",
+                "match": "grp-49-2-2tvghtb91oo",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-49-3-hcsddmghn7c",
+                "match": "grp-49-3-c57htakm4sg",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-49-4-bf11sv8a9dc",
+                "match": "grp-49-4-g0r8rr0d85g",
                 "regexp": false,
-                "value": 20000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -4217,9 +3756,9 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436352541_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743330127_error_log.txt"
   }
-      },
+    },
     {
   "dns": {
     "servers": [
@@ -4367,7 +3906,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "tr.eu-ffast.com",
+          "serverName": "tr.cdn-tech-images.com",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -4386,7 +3925,7 @@
   "remarks": "Турция 🇹🇷",
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436360474_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743338907_error_log.txt"
   }
     },
     {
@@ -4439,23 +3978,19 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-48-1-4aeo788hiok",
-      "grp-48-2-urq99d0987o",
-      "grp-48-3-cgr86o5vvjs",
-      "grp-48-4-49nnmoaq9ec"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-48-1-k9jfdeotk9o",
+      "grp-48-2-h33q35mk5i8",
+      "grp-48-3-9qoadi13p4k"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-48-1-4aeo788hiok",
+      "tag": "grp-48-1-k9jfdeotk9o",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -4485,7 +4020,7 @@
       }
     },
     {
-      "tag": "grp-48-2-urq99d0987o",
+      "tag": "grp-48-2-h33q35mk5i8",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -4519,41 +4054,7 @@
       }
     },
     {
-      "tag": "grp-48-3-cgr86o5vvjs",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "ba25cc21",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-48-4-49nnmoaq9ec",
+      "tag": "grp-48-3-9qoadi13p4k",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -4599,37 +4100,29 @@
       {
         "tag": "bal_48",
         "selector": [
-          "grp-48-1-4aeo788hiok",
-          "grp-48-2-urq99d0987o",
-          "grp-48-3-cgr86o5vvjs"
+          "grp-48-1-k9jfdeotk9o",
+          "grp-48-2-h33q35mk5i8"
         ],
-        "fallbackTag": "grp-48-4-49nnmoaq9ec",
+        "fallbackTag": "grp-48-3-9qoadi13p4k",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-48-1-4aeo788hiok",
+                "match": "grp-48-1-k9jfdeotk9o",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-48-2-urq99d0987o",
+                "match": "grp-48-2-h33q35mk5i8",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-48-3-cgr86o5vvjs",
+                "match": "grp-48-3-9qoadi13p4k",
                 "regexp": false,
-                "value": 15000000
-              },
-              {
-                "match": "grp-48-4-49nnmoaq9ec",
-                "regexp": false,
-                "value": 20000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -4725,7 +4218,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436371336_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743347246_error_log.txt"
   }
     },
     {
@@ -4778,23 +4271,19 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-50-1-cvh2irhh2d",
-      "grp-50-2-fdukd3lqrsk",
-      "grp-50-3-hduo6bu5oks",
-      "grp-50-4-v7pe04v4ncg"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-50-1-1qlnfnt5504",
+      "grp-50-2-pip3h12v1fo",
+      "grp-50-3-1vnm36vcjvs"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-50-1-cvh2irhh2d",
+      "tag": "grp-50-1-1qlnfnt5504",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -4824,7 +4313,7 @@
       }
     },
     {
-      "tag": "grp-50-2-fdukd3lqrsk",
+      "tag": "grp-50-2-pip3h12v1fo",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -4858,41 +4347,7 @@
       }
     },
     {
-      "tag": "grp-50-3-hduo6bu5oks",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "c5023bb2",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-50-4-v7pe04v4ncg",
+      "tag": "grp-50-3-1vnm36vcjvs",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -4938,37 +4393,29 @@
       {
         "tag": "bal_50",
         "selector": [
-          "grp-50-1-cvh2irhh2d",
-          "grp-50-2-fdukd3lqrsk",
-          "grp-50-3-hduo6bu5oks"
+          "grp-50-1-1qlnfnt5504",
+          "grp-50-2-pip3h12v1fo"
         ],
-        "fallbackTag": "grp-50-4-v7pe04v4ncg",
+        "fallbackTag": "grp-50-3-1vnm36vcjvs",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-50-1-cvh2irhh2d",
+                "match": "grp-50-1-1qlnfnt5504",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-50-2-fdukd3lqrsk",
+                "match": "grp-50-2-pip3h12v1fo",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-50-3-hduo6bu5oks",
+                "match": "grp-50-3-1vnm36vcjvs",
                 "regexp": false,
-                "value": 15000000
-              },
-              {
-                "match": "grp-50-4-v7pe04v4ncg",
-                "regexp": false,
-                "value": 20000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -5064,7 +4511,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436378753_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743355155_error_log.txt"
   }
     },
     {
@@ -5214,7 +4661,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "gb.lizeg.ru",
+          "serverName": "gb.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -5233,7 +4680,7 @@
   "remarks": "Великобритания 🇬🇧",
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436386312_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743368753_error_log.txt"
   }
     },
     {
@@ -5402,7 +4849,180 @@
   "remarks": "Казахстан 🇰🇿",
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436394419_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743376544_error_log.txt"
+  }
+    },
+    {
+  "dns": {
+    "servers": [
+      "1.1.1.1",
+      "1.0.0.1"
+    ],
+    "queryStrategy": "UseIP"
+  },
+  "routing": {
+    "rules": [
+      {
+        "type": "field",
+        "protocol": [
+          "bittorrent"
+        ],
+        "outboundTag": "block"
+      },
+      {
+        "type": "field",
+        "domain": [
+          "domain:oneme.ru",
+          "domain:max.ru",
+          "domain:sferum-dev.ru",
+          "domain:okcdn.ru",
+          "domain:vk-apps.ru",
+          "domain:vk.ru",
+          "domain:vk.com",
+          "domain:vk.cc",
+          "domain:vk.link",
+          "domain:vkontakte.ru",
+          "domain:vkontakte.com",
+          "domain:vk-cdn.net",
+          "domain:userapi.com",
+          "domain:vkuser.net",
+          "domain:vkuseraudio.com",
+          "domain:vkuseraudio.net",
+          "domain:vkuservideo.com",
+          "domain:vkuservideo.net",
+          "domain:vkuserlive.com",
+          "domain:vkuserlive.net",
+          "domain:vkpay.io",
+          "domain:vkpay.com",
+          "domain:vkpay.app",
+          "domain:vkcs.cloud",
+          "domain:ok.ru",
+          "domain:odkl.ru",
+          "domain:tamtam.chat",
+          "domain:mycdn.me",
+          "domain:ok.me",
+          "domain:apiok.ru",
+          "domain:apptracer.ru",
+          "domain:vkvideo.ru",
+          "domain:vk.company",
+          "domain:mail.ru",
+          "domain:tech-mail.ru",
+          "domain:vmailru.net",
+          "domain:smailru.net",
+          "domain:appsmail.ru",
+          "domain:cxhub.ru",
+          "domain:dzen.ru",
+          "domain:dzeninfra.ru",
+          "domain:vkplay.ru",
+          "domain:my.games",
+          "domain:algoritmika.org",
+          "domain:yaklass.ru",
+          "domain:umschool.net",
+          "domain:code-class.ru",
+          "domain:summerstage.ru",
+          "domain:vk-stadium.ru",
+          "domain:tetrika-school.ru",
+          "domain:yandex.ru",
+          "domain:yandex.net",
+          "domain:yandex.com",
+          "domain:ya.ru",
+          "domain:dzen.ru",
+          "full:go.yandex"
+        ],
+        "outboundTag": "direct"
+      }
+    ],
+    "domainMatcher": "hybrid",
+    "domainStrategy": "IPIfNonMatch"
+  },
+  "inbounds": [
+    {
+      "tag": "socks",
+      "port": 10808,
+      "listen": "127.0.0.1",
+      "protocol": "socks",
+      "settings": {
+        "udp": true,
+        "auth": "noauth"
+      },
+      "sniffing": {
+        "enabled": true,
+        "routeOnly": false,
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ]
+      }
+    },
+    {
+      "tag": "http",
+      "port": 10809,
+      "listen": "127.0.0.1",
+      "protocol": "http",
+      "settings": {
+        "allowTransparent": false,
+        "auth": "noauth"
+      },
+      "sniffing": {
+        "enabled": true,
+        "routeOnly": false,
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ]
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "tag": "proxy",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "test1125.gold-grove.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "new10.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "50",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "direct",
+      "protocol": "freedom"
+    },
+    {
+      "tag": "block",
+      "protocol": "blackhole"
+    }
+  ],
+  "remarks": "🇪🇪 Резервный",
+  "log": {
+    "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743384747_error_log.txt"
   }
     },
     {
@@ -5455,23 +5075,20 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-41-1-46uqoktj8os",
-      "grp-41-2-ior11j5jips",
-      "grp-41-3-v92t56ssdf4",
-      "grp-41-4-15fq9iiok4o"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-41-1-ldnd78a2ino",
+      "grp-41-2-gueidjm9bao",
+      "grp-41-3-v4l2ratjjks",
+      "grp-41-4-aeqt4mg5pio"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-41-1-46uqoktj8os",
+      "tag": "grp-41-1-ldnd78a2ino",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -5493,7 +5110,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "de.lizeg.ru",
+          "serverName": "de.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -5501,7 +5118,41 @@
       }
     },
     {
-      "tag": "grp-41-2-ior11j5jips",
+      "tag": "grp-41-2-gueidjm9bao",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "germany.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "50",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-41-3-v4l2ratjjks",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -5535,41 +5186,7 @@
       }
     },
     {
-      "tag": "grp-41-3-v92t56ssdf4",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "50",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-41-4-15fq9iiok4o",
+      "tag": "grp-41-4-aeqt4mg5pio",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -5615,37 +5232,35 @@
       {
         "tag": "bal_41",
         "selector": [
-          "grp-41-1-46uqoktj8os",
-          "grp-41-2-ior11j5jips",
-          "grp-41-3-v92t56ssdf4"
+          "grp-41-1-ldnd78a2ino",
+          "grp-41-2-gueidjm9bao",
+          "grp-41-3-v4l2ratjjks"
         ],
-        "fallbackTag": "grp-41-4-15fq9iiok4o",
+        "fallbackTag": "grp-41-4-aeqt4mg5pio",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-41-1-46uqoktj8os",
+                "match": "grp-41-1-ldnd78a2ino",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-41-2-ior11j5jips",
+                "match": "grp-41-2-gueidjm9bao",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-41-3-v92t56ssdf4",
+                "match": "grp-41-3-v4l2ratjjks",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-41-4-15fq9iiok4o",
+                "match": "grp-41-4-aeqt4mg5pio",
                 "regexp": false,
-                "value": 100000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -5741,7 +5356,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436402353_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743393163_error_log.txt"
   }
     },
     {
@@ -5794,23 +5409,20 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-59-1-utip79q4nmo",
-      "grp-59-2-bj3uulimk9g",
-      "grp-59-3-qu89du35fuc",
-      "grp-59-4-hb7ko0pgs1g"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-59-1-nm8s0fcu9q",
+      "grp-59-2-s9dj3e6elh8",
+      "grp-59-3-p0g9ubukgbk",
+      "grp-59-4-kb4ti4b4ok8"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-59-1-utip79q4nmo",
+      "tag": "grp-59-1-nm8s0fcu9q",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -5832,7 +5444,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "de.lizeg.ru",
+          "serverName": "de.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -5840,7 +5452,41 @@
       }
     },
     {
-      "tag": "grp-59-2-bj3uulimk9g",
+      "tag": "grp-59-2-s9dj3e6elh8",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "germany.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "50",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-59-3-p0g9ubukgbk",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -5874,41 +5520,7 @@
       }
     },
     {
-      "tag": "grp-59-3-qu89du35fuc",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "50",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-59-4-hb7ko0pgs1g",
+      "tag": "grp-59-4-kb4ti4b4ok8",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -5958,37 +5570,35 @@
       {
         "tag": "bal_59",
         "selector": [
-          "grp-59-1-utip79q4nmo",
-          "grp-59-2-bj3uulimk9g",
-          "grp-59-3-qu89du35fuc"
+          "grp-59-1-nm8s0fcu9q",
+          "grp-59-2-s9dj3e6elh8",
+          "grp-59-3-p0g9ubukgbk"
         ],
-        "fallbackTag": "grp-59-4-hb7ko0pgs1g",
+        "fallbackTag": "grp-59-4-kb4ti4b4ok8",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-59-1-utip79q4nmo",
+                "match": "grp-59-1-nm8s0fcu9q",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-59-2-bj3uulimk9g",
+                "match": "grp-59-2-s9dj3e6elh8",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-59-3-qu89du35fuc",
+                "match": "grp-59-3-p0g9ubukgbk",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-59-4-hb7ko0pgs1g",
+                "match": "grp-59-4-kb4ti4b4ok8",
                 "regexp": false,
-                "value": 100000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -6084,7 +5694,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436410338_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743401224_error_log.txt"
   }
     },
     {
@@ -6137,23 +5747,20 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-51-1-d142gdcesjg",
-      "grp-51-2-ml4d4if4kl8",
-      "grp-51-3-qcqhk73b3mc",
-      "grp-51-4-llm175h3q68"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-51-1-ree74cc2ik",
+      "grp-51-2-7kqdnkkf8jk",
+      "grp-51-3-f1boeffunc4",
+      "grp-51-4-ui122ou2np"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-51-1-d142gdcesjg",
+      "tag": "grp-51-1-ree74cc2ik",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -6175,7 +5782,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "de.lizeg.ru",
+          "serverName": "de.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -6183,7 +5790,41 @@
       }
     },
     {
-      "tag": "grp-51-2-ml4d4if4kl8",
+      "tag": "grp-51-2-7kqdnkkf8jk",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "germany.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "50",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-51-3-f1boeffunc4",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -6217,41 +5858,7 @@
       }
     },
     {
-      "tag": "grp-51-3-qcqhk73b3mc",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "50",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-51-4-llm175h3q68",
+      "tag": "grp-51-4-ui122ou2np",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -6301,37 +5908,35 @@
       {
         "tag": "bal_51",
         "selector": [
-          "grp-51-1-d142gdcesjg",
-          "grp-51-2-ml4d4if4kl8",
-          "grp-51-3-qcqhk73b3mc"
+          "grp-51-1-ree74cc2ik",
+          "grp-51-2-7kqdnkkf8jk",
+          "grp-51-3-f1boeffunc4"
         ],
-        "fallbackTag": "grp-51-4-llm175h3q68",
+        "fallbackTag": "grp-51-4-ui122ou2np",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-51-1-d142gdcesjg",
+                "match": "grp-51-1-ree74cc2ik",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-51-2-ml4d4if4kl8",
+                "match": "grp-51-2-7kqdnkkf8jk",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-51-3-qcqhk73b3mc",
+                "match": "grp-51-3-f1boeffunc4",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-51-4-llm175h3q68",
+                "match": "grp-51-4-ui122ou2np",
                 "regexp": false,
-                "value": 100000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -6427,7 +6032,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436417864_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743409321_error_log.txt"
   }
     },
     {
@@ -6480,23 +6085,20 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-60-1-eg3uhm7k8c4",
-      "grp-60-2-oprqac0cfac",
-      "grp-60-3-r6r09lsc41k",
-      "grp-60-4-q790v7178dc"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-60-1-sasr6451g3g",
+      "grp-60-2-4n0dtir1568",
+      "grp-60-3-gotll0k4l7c",
+      "grp-60-4-c9ndn0pa3gk"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-60-1-eg3uhm7k8c4",
+      "tag": "grp-60-1-sasr6451g3g",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -6518,7 +6120,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "de.lizeg.ru",
+          "serverName": "de.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -6526,7 +6128,41 @@
       }
     },
     {
-      "tag": "grp-60-2-oprqac0cfac",
+      "tag": "grp-60-2-4n0dtir1568",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "germany.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "50",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-60-3-gotll0k4l7c",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -6560,41 +6196,7 @@
       }
     },
     {
-      "tag": "grp-60-3-r6r09lsc41k",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "port": 443,
-            "users": [
-              {
-                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
-                "flow": "",
-                "encryption": "none"
-              }
-            ],
-            "address": "31.177.111.37"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "mode": false,
-          "authority": "",
-          "serviceName": "ads.x5.ru"
-        },
-        "realitySettings": {
-          "shortId": "50",
-          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
-          "serverName": "www.gazeta-business.ru",
-          "fingerprint": "edge"
-        }
-      }
-    },
-    {
-      "tag": "grp-60-4-q790v7178dc",
+      "tag": "grp-60-4-c9ndn0pa3gk",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -6616,7 +6218,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "de.lizeg.ru",
+          "serverName": "de.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -6640,37 +6242,35 @@
       {
         "tag": "bal_60",
         "selector": [
-          "grp-60-1-eg3uhm7k8c4",
-          "grp-60-2-oprqac0cfac",
-          "grp-60-3-r6r09lsc41k"
+          "grp-60-1-sasr6451g3g",
+          "grp-60-2-4n0dtir1568",
+          "grp-60-3-gotll0k4l7c"
         ],
-        "fallbackTag": "grp-60-4-q790v7178dc",
+        "fallbackTag": "grp-60-4-c9ndn0pa3gk",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-60-1-eg3uhm7k8c4",
+                "match": "grp-60-1-sasr6451g3g",
                 "regexp": false,
                 "value": 1
               },
               {
-                "match": "grp-60-2-oprqac0cfac",
+                "match": "grp-60-2-4n0dtir1568",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-60-3-r6r09lsc41k",
+                "match": "grp-60-3-gotll0k4l7c",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-60-4-q790v7178dc",
+                "match": "grp-60-4-c9ndn0pa3gk",
                 "regexp": false,
-                "value": 300000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -6766,7 +6366,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436426967_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743418199_error_log.txt"
   }
     },
     {
@@ -6819,22 +6419,85 @@
       }
     }
   ],
-  "burstObservatory": {
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
     "subjectSelector": [
-      "grp-58-1-44h3jv1lbv4",
-      "grp-58-2-4h78i5ij3ug",
-      "grp-58-3-024lc2ubp2s"
-    ],
-    "pingConfig": {
-      "destination": "http://ping.eu-fffast.com/generate_204",
-      "interval": "1m",
-      "sampling": 3,
-      "timeout": "5s"
-    }
+      "grp-62-1-sco0csnj2n",
+      "grp-62-2-3h48e92b7nk",
+      "grp-62-3-9erk2qcvfs4",
+      "grp-62-4-61c8pjqeobc",
+      "grp-62-5-9ebigo7hm1s"
+    ]
   },
   "outbounds": [
     {
-      "tag": "grp-58-1-44h3jv1lbv4",
+      "tag": "grp-62-1-sco0csnj2n",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "test.fine-pond.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "de.anonpro.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "50",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-62-2-3h48e92b7nk",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "germany.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "50",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-62-3-9erk2qcvfs4",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -6868,7 +6531,322 @@
       }
     },
     {
-      "tag": "grp-58-2-4h78i5ij3ug",
+      "tag": "grp-62-4-61c8pjqeobc",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "metrics.pc-club.app",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "mlkem768x25519plus.native.0rtt.v-7SQRHD1uQ1dFudMkXoGqHrisnsnYjzICLWmc3l1iY.lvV9jnuFV8xkhxwDmGQOWHEHyepeTsN4YkHDWQTIN6I6uxkufqgnC-rEZICW6SgltNO2FjanZLepI4iosvaDl0teXhGnZEEJpWN0PWspNvtWCuRsQfA4MvnE_XcMabIcunASPtV2jhVXFsvNZTkM31hSLwFvSdGet3YShvJS7pmkddiAXmiyghiSCwvBpsB0uRIpFPgrx0mTtYe7gbG08hKoGveHq4lfDRUX-ImV3nqLmmKCU3GU7ZOSbhQs_ZwZ7UkEREXN2dESt8Qz4YFw3WifW3utOiF70xqO5TZ0EShHqNFms7elmzlhtEEkbfbAAvWbt3ab93pQSAgGYNsIiHgJc2F1CmgzWpA2p7uFSpqBpZE_HhxE4qA2gEFDT2lV8OyF4QtJ88PCkFqIGXEXn1SfHEGOESG6YIa31xI6pflx56EnizqlqEfDTHWTiCUQA1qjsShvhcq_FaJTthRXOmElOAcQc-e4NfK5vlkcroPIqIYnkccaXlsWw1Sa48pOc0U1N6GmMtB3WeoJtygap_elcISRPZq15Thj1eGP_0BRjfQe9RaYz6Qj8Sl2L2JrrvRElpYPq4qGNUvAHjBJBzWmzrU70tfPTLdyddE3OrAjOOJBYkhzVewlzsxBTWikZPsrrXhpk0QeuctIBHjJiHgLRxurlaN3t8ZRMhyi1PlQgPQX1ZtMqmaCDaRn8QFn1WlJgCoLIFZv_MMOvbJFcWx5OeSXsLxokEmoZtsYOWjDdggcqTtNgXpM1wuj7-eIq4xzjlccIeig43fK-7JLcQESVasA_EA-Kyx-jIkyl6FEoxhM5EJMEwt9-7wB6Hi6vTJRDVmJLQDHlxqTS3haAOcLZxI7ooCjuUmKh3Oyedx1HVHA0lBKl_YwdFMYApwWmHklSTQnHAItPUtTw7vNIEFBygStijW4Z6CpnuFGdlGkzdkiaLw-1Ea4MRO3tISScXAXGlmOLIhOlrSk04I5H1OApehNv1IS1PYkMzYSUJUCMGRk5XC7RVh32MhdSjKALDU2tcJjSHk2cGpKhPuBELFhvLpoYEl9A4C4OMnJkCKi22qMuikbA0kUrLBH50M1_6G_7rJFAgtLP-mU6JnOw4kVWUDE_Mly62Mr07ys1BUIl8edGzI8PYSzIpx_tvF6twF6QTUX65d2hSsezLQ3uIFtgfYgIKWZUuN7UqHG4_YPVZxLhAAlUwuEqYeh49ZjTbsMZDxSCiigMsWidpmIqjJkTdHD0iS2WpoDv0qUPZpIwoUNznU9iDRxPfQgSkuSONOiEiMq16K9yPy2z_CM-JFtnHJ6TpFKbjGZJ9dBPIFEapCOxeBgaANmA2nMfXdu1vRAy8ZbayYHSNhL1rBEC2N-5JZkfKQ7X9FEpKGk2-E2vwuNbxYc4jYeQtlUKNK7F7MTiFx2UXLMiqAU3fYsAXYxSgMG1RpzLthre-YngMTK5ioK4HEBHFYu39cp9KRnqbcGZfWvUdYzUmypQbYR4iQtH4U0YhXHnfV_cPkNowo70xOTluMFXTBQP9cRz0I0JVpD1z-0eXl-JU7ncW_9g3FSl9Fi5nxzklkhj4SGKwc",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "wsSettings": {
+          "path": "/videos/k.mp4",
+          "headers": {
+            "Host": "metrics.pc-club.app"
+          }
+        },
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "metrics.pc-club.app",
+          "fingerprint": "edge",
+          "alpn": [
+            "http/1.1"
+          ]
+        }
+      }
+    },
+    {
+      "tag": "grp-62-5-9ebigo7hm1s",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "test.fine-vault.test-cdn-kkk.com",
+            "port": 50443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "ads.x5.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "50",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "direct",
+      "protocol": "freedom"
+    },
+    {
+      "tag": "block",
+      "protocol": "blackhole"
+    }
+  ],
+  "remarks": "🇫🇮 LTE #5",
+  "routing": {
+    "domainMatcher": "hybrid",
+    "domainStrategy": "AsIs",
+    "balancers": [
+      {
+        "tag": "bal_62",
+        "selector": [
+          "grp-62-1-sco0csnj2n",
+          "grp-62-2-3h48e92b7nk",
+          "grp-62-3-9erk2qcvfs4",
+          "grp-62-4-61c8pjqeobc"
+        ],
+        "fallbackTag": "grp-62-5-9ebigo7hm1s",
+        "strategy": {
+          "type": "leastLoad",
+          "settings": {
+            "baselines": [],
+            "costs": [
+              {
+                "match": "grp-62-1-sco0csnj2n",
+                "regexp": false,
+                "value": 1
+              },
+              {
+                "match": "grp-62-2-3h48e92b7nk",
+                "regexp": false,
+                "value": 2147483647
+              },
+              {
+                "match": "grp-62-3-9erk2qcvfs4",
+                "regexp": false,
+                "value": 2147483647
+              },
+              {
+                "match": "grp-62-4-61c8pjqeobc",
+                "regexp": false,
+                "value": 2147483647
+              },
+              {
+                "match": "grp-62-5-9ebigo7hm1s",
+                "regexp": false,
+                "value": 2147483647
+              }
+            ],
+            "expected": 1,
+            "maxRTT": "6s"
+          }
+        }
+      }
+    ],
+    "rules": [
+      {
+        "type": "field",
+        "protocol": [
+          "bittorrent"
+        ],
+        "outboundTag": "block"
+      },
+      {
+        "type": "field",
+        "outboundTag": "direct",
+        "domain": [
+          "domain:oneme.ru",
+          "domain:max.ru",
+          "domain:sferum-dev.ru",
+          "domain:okcdn.ru",
+          "domain:vk-apps.ru",
+          "domain:vk.ru",
+          "domain:vk.com",
+          "domain:vk.cc",
+          "domain:vk.link",
+          "domain:vkontakte.ru",
+          "domain:vkontakte.com",
+          "domain:vk-cdn.net",
+          "domain:userapi.com",
+          "domain:vkuser.net",
+          "domain:vkuseraudio.com",
+          "domain:vkuseraudio.net",
+          "domain:vkuservideo.com",
+          "domain:vkuservideo.net",
+          "domain:vkuserlive.com",
+          "domain:vkuserlive.net",
+          "domain:vkpay.io",
+          "domain:vkpay.com",
+          "domain:vkpay.app",
+          "domain:vkcs.cloud",
+          "domain:ok.ru",
+          "domain:odkl.ru",
+          "domain:tamtam.chat",
+          "domain:mycdn.me",
+          "domain:ok.me",
+          "domain:apiok.ru",
+          "domain:apptracer.ru",
+          "domain:vkvideo.ru",
+          "domain:vk.company",
+          "domain:mail.ru",
+          "domain:tech-mail.ru",
+          "domain:vmailru.net",
+          "domain:smailru.net",
+          "domain:appsmail.ru",
+          "domain:cxhub.ru",
+          "domain:dzen.ru",
+          "domain:dzeninfra.ru",
+          "domain:vkplay.ru",
+          "domain:my.games",
+          "domain:algoritmika.org",
+          "domain:yaklass.ru",
+          "domain:umschool.net",
+          "domain:code-class.ru",
+          "domain:summerstage.ru",
+          "domain:vk-stadium.ru",
+          "domain:tetrika-school.ru",
+          "domain:yandex.ru",
+          "domain:yandex.net",
+          "domain:yandex.com",
+          "domain:ya.ru",
+          "domain:gosuslugi.ru",
+          "domain:wildberries.ru",
+          "domain:ozon.ru",
+          "domain:ozon.com",
+          "domain:ozone.ru",
+          "full:go.yandex"
+        ]
+      },
+      {
+        "type": "field",
+        "inboundTag": [
+          "socks",
+          "http"
+        ],
+        "network": "tcp,udp",
+        "balancerTag": "bal_62"
+      }
+    ]
+  },
+  "log": {
+    "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743426486_error_log.txt"
+  }
+    },
+    {
+  "dns": {
+    "queryStrategy": "UseIP",
+    "servers": [
+      "1.1.1.1",
+      "1.0.0.1",
+      "8.8.8.8",
+      "8.8.4.4"
+    ]
+  },
+  "inbounds": [
+    {
+      "tag": "socks",
+      "port": 10808,
+      "listen": "127.0.0.1",
+      "protocol": "socks",
+      "settings": {
+        "udp": true,
+        "auth": "noauth"
+      },
+      "sniffing": {
+        "enabled": true,
+        "routeOnly": false,
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ]
+      }
+    },
+    {
+      "tag": "http",
+      "port": 10809,
+      "listen": "127.0.0.1",
+      "protocol": "http",
+      "settings": {
+        "allowTransparent": false,
+        "auth": "noauth"
+      },
+      "sniffing": {
+        "enabled": true,
+        "routeOnly": false,
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ]
+      }
+    }
+  ],
+  "observatory": {
+    "enableConcurrency": true,
+    "probeInterval": "1m",
+    "probeUrl": "http://ping.eu-fffast.com/generate_204",
+    "subjectSelector": [
+      "grp-58-1-tkpvqsfl4pc",
+      "grp-58-2-43pgsr158n",
+      "grp-58-3-gemrh76qbb8"
+    ]
+  },
+  "outbounds": [
+    {
+      "tag": "grp-58-1-tkpvqsfl4pc",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "germany.raw-moose.test-cdn-kkk.com",
+            "port": 443,
+            "users": [
+              {
+                "id": "80675306-81ad-455d-b78f-e4d54571f7fa",
+                "encryption": "none",
+                "flow": ""
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "grpcSettings": {
+          "serviceName": "ads.x5.ru",
+          "authority": "",
+          "mode": false
+        },
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "videos.amberzone.ru",
+          "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
+          "shortId": "50",
+          "fingerprint": "edge"
+        }
+      }
+    },
+    {
+      "tag": "grp-58-2-43pgsr158n",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -6881,7 +6859,7 @@
                 "encryption": "none"
               }
             ],
-            "address": "31.177.111.37"
+            "address": "91.240.87.221"
           }
         ]
       },
@@ -6902,7 +6880,7 @@
       }
     },
     {
-      "tag": "grp-58-3-024lc2ubp2s",
+      "tag": "grp-58-3-gemrh76qbb8",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -6924,7 +6902,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "de.lizeg.ru",
+          "serverName": "de.anonpro.ru",
           "publicKey": "-tePObR3oZwGAUOb5kqTYkNWl6rtUKl0RFuzuu06wgw",
           "shortId": "50",
           "fingerprint": "edge"
@@ -6948,31 +6926,29 @@
       {
         "tag": "bal_58",
         "selector": [
-          "grp-58-1-44h3jv1lbv4",
-          "grp-58-2-4h78i5ij3ug"
+          "grp-58-1-tkpvqsfl4pc",
+          "grp-58-2-43pgsr158n"
         ],
-        "fallbackTag": "grp-58-3-024lc2ubp2s",
+        "fallbackTag": "grp-58-3-gemrh76qbb8",
         "strategy": {
           "type": "leastLoad",
           "settings": {
-            "baselines": [
-              "4s"
-            ],
+            "baselines": [],
             "costs": [
               {
-                "match": "grp-58-1-44h3jv1lbv4",
+                "match": "grp-58-1-tkpvqsfl4pc",
                 "regexp": false,
-                "value": 10000000
+                "value": 2147483647
               },
               {
-                "match": "grp-58-2-4h78i5ij3ug",
+                "match": "grp-58-2-43pgsr158n",
                 "regexp": false,
-                "value": 15000000
+                "value": 2147483647
               },
               {
-                "match": "grp-58-3-024lc2ubp2s",
+                "match": "grp-58-3-gemrh76qbb8",
                 "regexp": false,
-                "value": 30000000
+                "value": 2147483647
               }
             ],
             "expected": 1,
@@ -7068,7 +7044,7 @@
   },
   "log": {
     "access": "/data/user/0/com.happproxy/files/logs/access/access_log.txt",
-    "error": "/data/user/0/com.happproxy/files/logs/error/1791436434179_error_log.txt"
+    "error": "/data/user/0/com.happproxy/files/logs/error/1794743435794_error_log.txt"
   }
-    },
+    }
 ]
